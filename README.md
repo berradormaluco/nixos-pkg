@@ -5,7 +5,7 @@ Gerenciador declarativo em JSON (`packages.json`) para pacotes e fontes no NixOS
 ## Instalação
 
 ```bash
-git clone [https://github.com/berradormaluco/nixos-pkg.git](https://github.com/berradormaluco/nixos-pkg.git)
+git clone https://github.com/berradormaluco/nixos-pkg.git
 cd nixos-pkg
 ./install.sh
 source ~/.bashrc
